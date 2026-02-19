@@ -217,7 +217,7 @@ const AIDemo: React.FC = () => {
             {/* Statistics */}
             <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-100">
               <h4 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                <span>📊</span> Analysis Results
+                Analysis Results
               </h4>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="text-center p-4 bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl border border-blue-200">
@@ -244,7 +244,7 @@ const AIDemo: React.FC = () => {
             {/* Sentiment */}
             <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-100">
               <h4 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                <span>🧠</span> Sentiment Analysis
+                 Sentiment Analysis
               </h4>
               <div className="flex flex-wrap items-center gap-4">
                 <span className={`px-8 py-3 rounded-full font-bold text-lg border-2 ${getSentimentColor(result.stats.sentiment.label)}`}>
@@ -264,7 +264,7 @@ const AIDemo: React.FC = () => {
             {Object.values(result.stats.entities).some(arr => arr.length > 0) && (
               <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-100">
                 <h4 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                  <span>🏷️</span> Named Entities
+                   Named Entities
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                   {result.stats.entities.people.length > 0 && (
@@ -335,7 +335,7 @@ const AIDemo: React.FC = () => {
             {result.stats.keyPhrases.length > 0 && (
               <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-100">
                 <h4 className="text-2xl font-bold mb-6 flex items-center gap-2">
-                  <span>🔑</span> Key Phrases
+                  Key Phrases
                 </h4>
                 <div className="flex flex-wrap gap-3">
                   {result.stats.keyPhrases.slice(0, 8).map((phrase, i) => (
@@ -350,10 +350,7 @@ const AIDemo: React.FC = () => {
               </div>
             )}
 
-            {/* Tech badge */}
-            <div className="text-center text-sm text-gray-500 font-mono">
-              🐍 Powered by Python 3.9 • Running on Netlify Serverless • 100% Free
-            </div>
+            
           </div>
         )}
       </div>

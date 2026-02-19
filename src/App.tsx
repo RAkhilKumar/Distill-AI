@@ -3,6 +3,7 @@ import IntroScreen from './components/IntroScreen'
 import Hero from './components/Hero'
 import AIDemo from './components/AIDemo'
 import Footer from './components/Footer'
+import Features from './components/Features'
 
 export default function App() {
   const [showIntro, setShowIntro] = useState(true)
@@ -39,6 +40,7 @@ export default function App() {
     <div className="min-h-screen bg-white">
       <Hero />
       <AIDemo />
+      <Features />
       <Footer />
     </div>
   )
